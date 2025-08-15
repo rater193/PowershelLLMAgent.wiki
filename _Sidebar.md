@@ -1,4 +1,4 @@
 # API Reference
-* [(Commandlet) New-Agent](Commandlet-New-Agent)
-* [(CLASS) Agent](Class-Agent)
-* [(CLASS) ChatHistory](Class-ChatHistory)
+* [(Commandlet) New-Agent](New-Agent)
+* [(CLASS) Agent](Agent)
+* [(CLASS) ChatHistory](ChatHistory)
