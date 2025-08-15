@@ -1,2 +1,2 @@
 # API Reference
-[New-Agent](/api/powershell/commandlets/New-Agent)
+* [New-Agent](/api/powershell/commandlets/New-Agent)
